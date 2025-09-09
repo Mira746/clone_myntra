@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login - Myntra Clone</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/user_login.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <a class="brand" href="index.html"><i class="fas fa-shopping-bag"></i> Myntra Clone</a>
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="admin_login.html">Admin Login</a>
+            <a href="register.html">Register</a>
+        </div>
+    </nav>
+    <div class="login-container">
+        <div class="login-header">
+            <div class="user-icon">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <h1>Welcome Back</h1>
+            <p>Sign in to your user account</p>
+        </div>
+        
+        <div class="login-form">
+            <form id="userLoginForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" class="form-control" id="email" name="email" required placeholder="Enter your email address">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" class="form-control" id="password" name="password" required placeholder="Enter your password">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-login">
+                    <i class="fas fa-sign-in-alt"></i> Sign In to User Account
+                </button>
+            </form>
+
+            <div class="register-link">
+                <p>Don't have an account? <a href="register.html">Register here</a></p>
+            </div>
+
+            <div class="demo-credentials">
+                <h6>
+                    <i class="fas fa-info-circle"></i> 
+                    Demo User Credentials
+                </h6>
+                <div class="credentials-grid">
+                    <div class="credential-item">
+                        <strong>Test User Account:</strong>
+                        <small>Email: alice@gmail.com<br>Password: alice123</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-link">
+                <p>Are you an administrator? <a href="admin_login.html">Login here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('userLoginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            // For now, just show an alert (backend will be implemented later)
+            alert(`User Login attempt:\nEmail: ${email}\n\nBackend will be implemented later!`);
+            
+            // You can redirect to user home page
+            // window.location.href = 'user_home.html';
+        });
+    </script>
+</body>
+</html>

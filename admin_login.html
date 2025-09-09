@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Myntra Clone</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/admin_login.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <a class="brand" href="index.html"><i class="fas fa-shopping-bag"></i> Myntra Clone</a>
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="user_login.html">User Login</a>
+            <a href="register.html">Register</a>
+        </div>
+    </nav>
+    <div class="login-container">
+        <div class="login-header">
+            <div class="admin-icon">
+                <i class="fas fa-user-shield"></i>
+            </div>
+            <h1>Admin Portal</h1>
+            <p>Secure access to administrative dashboard</p>
+        </div>
+        
+        <div class="login-form">
+            <form id="adminLoginForm">
+                <div class="form-group">
+                    <label for="email">Admin Email</label>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" class="form-control" id="email" name="email" required placeholder="Enter admin email address">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Admin Password</label>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" class="form-control" id="password" name="password" required placeholder="Enter admin password">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-login">
+                    <i class="fas fa-shield-alt"></i> Access Admin Dashboard
+                </button>
+            </form>
+
+            <div class="demo-credentials">
+                <h6>
+                    <i class="fas fa-key"></i> 
+                    Demo Admin Credentials
+                </h6>
+                <div class="credentials-grid">
+                    <div class="credential-item">
+                        <strong>Test Admin Account:</strong>
+                        <small>Email: admin1@gmail.com<br>Password: admin123</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="user-link">
+                <p>Are you a regular user? <a href="user_login.html">Login here</a></p>
+            </div>
+
+            <div class="security-notice">
+                <i class="fas fa-exclamation-triangle"></i>
+                <small>This is a secure admin portal. Unauthorized access is prohibited.</small>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('adminLoginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            // For now, just show an alert (backend will be implemented later)
+            alert(`Admin Login attempt:\nEmail: ${email}\n\nBackend will be implemented later!`);
+            
+            // You can redirect to admin dashboard
+            // window.location.href = 'admin_dashboard.html';
+        });
+    </script>
+</body>
+</html>
